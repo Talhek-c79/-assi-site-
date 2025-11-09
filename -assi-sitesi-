@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Şahsi Site</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #000000; /* Arka plan siyah */
+      color: #ffffff;           /* Yazı beyaz */
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+      line-height: 1.5;
+      white-space: pre-wrap;    /* Satır sonlarını korur */
+    }
+
+    .fade-in {
+      opacity: 0;
+      animation: fadeIn 3s forwards, shake 1s infinite alternate;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    @keyframes shake {
+      0% { transform: translate(0px, 0px); }
+      25% { transform: translate(1px, -1px); }
+      50% { transform: translate(-1px, 1px); }
+      75% { transform: translate(1px, 1px); }
+      100% { transform: translate(-1px, -1px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="fade-in">
+Şeytanın dünyayı yönettiği ne kadar yalansa  
+Yalanın dünyayı yönettiği o kadar gerçektir  
+Ki şeytan yalanların içindeki gizli gerçeklerdir
+  </div>
+</body>
+</html>
